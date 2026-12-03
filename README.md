@@ -13,12 +13,14 @@
 آخر نسخة دائماً:
 
 ```
-https://github.com/3laawi/mirzam-play-tv/releases/latest/download/MIRZAM-PLAY-TV.apk
+https://raw.githubusercontent.com/3laawi/mirzam-play-tv/main/MIRZAM-PLAY-TV.apk
 ```
 
 ## بعد التثبيت
 
 افتح MIRZAM PLAY واضغط «منح الإذن»، أو من الإعدادات ← التطبيقات ← وصول خاص للتطبيقات ← العرض فوق التطبيقات الأخرى.
+
+النسخة الحالية: 0.1.1
 
 ## الأمان
 
