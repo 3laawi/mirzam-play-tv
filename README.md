@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/3laawi/mirzam-play-tv/main/MIRZAM-PLAY-TV.apk
 
 افتح MIRZAM PLAY واضغط «منح الإذن»، أو من الإعدادات ← التطبيقات ← وصول خاص للتطبيقات ← العرض فوق التطبيقات الأخرى.
 
-النسخة الحالية: 0.1.1
+النسخة الحالية: 0.1.2
 
 ## الأمان
 
